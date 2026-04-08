@@ -1,0 +1,30 @@
+*{
+    box-sizing: border-box;
+    padding: 0%;
+    margin: 0%;
+}
+
+body{
+    font-size: 22px;
+    line-height: 2;
+    background-color: black;
+    color: white;
+
+}
+
+.contenedor{
+    max-width: 960px;
+    margin: 100px auto;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 20% 50% 30%;
+    grid-template-rows: 200px 300px 100px;
+}
+
+.parte{
+    background-color: red;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bold;
+    padding: 22x;
+    border: bisque 1px solid;
+}
